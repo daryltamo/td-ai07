@@ -1,0 +1,7 @@
+Why do I get:
+
+he filename, directory name, or volume label syntax is incorrect.
+
+when  executing:
+
+spark = SparkSession.builder.getOrCreate()
