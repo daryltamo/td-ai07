@@ -1,0 +1,39 @@
+[project]
+name="esimotam_data_warehouse_for_AI07P24"
+version = "0.1.0"
+authors = [
+    {name= "Emmanuel Daryl Simo Tamo", email="emmanuel-daryl.simo-tamo@etu.utc.fr"}
+]
+description = "A data warehouse a hospital's management"
+dependencies = [
+    "os"
+    "numpy"
+    "pandas"
+    "scipy"
+    "matplotlib"
+    "pyarrow"
+    "pyspark"
+    "datetime"
+    "shiny"
+    "streamlit"
+]
+
+[build-system]
+requires = ["poetry>=1.1.0"]
+build-backend = "poetry.masonry.api"
+
+[tool.poetry]
+name = "esimotam_data_warehouse_for_AI07P24"
+version = "0.1.0"
+authors = [
+    {name= "Emmanuel Daryl Simo Tamo", email="emmanuel-daryl.simo-tamo@etu.utc.fr"}
+]
+description = "A data warehouse a hospital's management"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pyspark = "^3.5.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0", "setuptools", "wheel"]
+build-backend = "poetry.core.masonry.api"
