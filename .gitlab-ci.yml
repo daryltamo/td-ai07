@@ -20,11 +20,16 @@ stages:
 - build
 - test
 - deploy
-- sast
 
 before_script:
 - python -m venv venv
-- source venv/bin/activate
+- source venv/bin/activate venv
+
+build:
+  stage: build
+  script:
+  - pip install -r requirements.txt
+  - python setup.py install
 
 sast:
   stage: test
