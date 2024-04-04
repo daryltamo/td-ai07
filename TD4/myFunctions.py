@@ -16,7 +16,8 @@ from pyspark.sql import Row
 
 from pyspark.sql.functions import *
 
-DATA_DIR = os.path.join(os.path.dirname(__file__), 'data')
+# DATA_DIR = os.path.join(os.path.dirname(__file__), 'data')
+DATA_DIR = "./data"
 
 def load_Spark_Star(a):
 
