@@ -16,20 +16,19 @@ from pyspark.sql import Row
 
 from pyspark.sql.functions import *
 
-
+DATA_DIR = os.path.join(os.path.dirname(__file__), 'data')
 
 def load_Spark_Star(a):
 
 
     spark = SparkSession.builder.getOrCreate()  
 
-    psdf_administration = ps.read_csv("../data/data_administration.csv", index_col='KeyConsult')
-    psdf_medecins = ps.read_csv("../data/data_medecins.csv", index_col='KeyMedecin')
-
-    psdf_diagnostics = ps.read_csv("../data/data_diagnostics.csv", index_col='KeyConsult')
-    psdf_treatments = ps.read_csv("../data/data_treatments.csv", index_col='KeyTreatment')
-    psdf_medicaments = ps.read_csv("../data/data_medicaments.csv", index_col='KeyMedicament')
-    psdf_chambres = ps.read_csv("../data/data_chambres.csv", index_col='KeyChambre')
+    psdf_administration = ps.read_csv(os.path.join(DATA_DIR, 'data_administration.csv'), index_col='KeyConsult')
+    psdf_medecins = ps.read_csv(os.path.join(DATA_DIR, 'data_medecins.csv'), index_col='KeyMedecin')
+    psdf_diagnostics = ps.read_csv(os.path.join(DATA_DIR, 'data_diagnostics.csv'), index_col='KeyConsult')
+    psdf_treatments = ps.read_csv(os.path.join(DATA_DIR, 'data_treatments.csv'), index_col='KeyTreatment')
+    psdf_medicaments = ps.read_csv(os.path.join(DATA_DIR, 'data_medicaments.csv'), index_col='KeyMedicament')
+    psdf_chambres = ps.read_csv(os.path.join(DATA_DIR, 'data_chambres.csv'), index_col='KeyChambre')
 
     sdf_administration = psdf_administration.to_spark(index_col='KeyConsult')
     sdf_medecins = psdf_medecins.to_spark(index_col='KeyMedecin')
