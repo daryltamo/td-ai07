@@ -1,0 +1,8 @@
+- Authors:
+  - Emmanuel Daryl SIMO TAMO
+    - name: Emmanuel Daryl Simo Tamo
+    - mail: emmanuel-daryl.simo-tamo@etu.utc.fr
+- Reviewers:
+  - Cyprien GILET
+    - name: Cyprien GILET
+    - mail: cyprien.gilet@hds.utc.fr
